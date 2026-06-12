@@ -1,3 +1,4 @@
+// ATTENTION: This script is deprecated. Do not use it unless explicitly instructed by the MongoDB team.
 var _version = "0.11";
 
 (function () {
